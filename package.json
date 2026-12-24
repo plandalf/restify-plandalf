@@ -1,0 +1,36 @@
+{
+  "name": "restify-plandalf",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Plandalf",
+  "description": "Plandalf Buy buttons, inline Checkouts and Deadline timers for Restify templates",
+  "repository": "github:plandalf/restify-plandalf",
+  "keywords": [
+    "restify",
+    "templates",
+    "plandalf",
+    "checkout",
+    "restify-plugin"
+  ],
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "files": [
+    "src",
+    "CHANGELOG.md",
+    "logo.png"
+  ],
+  "peerDependencies": {
+    "restify": "^12.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "lint": "eslint src test.mjs demo"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "neostandard": "^0.14.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
